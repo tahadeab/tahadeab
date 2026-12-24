@@ -25,14 +25,36 @@ There I publish projects such as:
 
 | Project | Description | Tech |
 |---|---|---|
-| [GYM-Management-System](https://github.com/tahadeab/GYM-Management-System) | Bilingual gym operations platform (members, subscriptions, bookings, reports) | React · tRPC · Drizzle · Electron |
-| [note_taking_app](https://github.com/tahadeab/note_taking_app) | Bilingual note-taking app with rich text, tags, reminders & attachments | Flutter · React · TypeScript |
+| [gym-management-system](https://github.com/tahadeab/gym-management-system) | Bilingual gym operations platform (members, subscriptions, bookings, reports) | React · tRPC · Drizzle · Electron |
+| [note-taking-app](https://github.com/tahadeab/note-taking-app) | Bilingual note-taking app with rich text, tags, reminders & attachments | Flutter · React · TypeScript |
 | [log-analysis-pipeline](https://github.com/tahadeab/log-analysis-pipeline) | Real-time distributed log analysis with anomaly detection | Python · FastAPI · Redis · ClickHouse |
 | [sentiment-analysis-platform](https://github.com/tahadeab/sentiment-analysis-platform) | Sentiment & topic analysis dashboard for Arabic/English reviews | FastAPI · React · Transformers · BERTopic |
 | [tech-news-ai-agent](https://github.com/tahadeab/tech-news-ai-agent) | Autonomous bilingual tech-news agent → Telegram reports | Python · LLM · RSS |
-| [financial_management_system](https://github.com/tahadeab/financial_management_system) | Bilingual financial management system with 2FA & reports | TypeScript |
-| [RosterFlow](https://github.com/tahadeab/RosterFlow) | Team roster management system | C++ |
+| [financial-management-system](https://github.com/tahadeab/financial-management-system) | Bilingual financial management system with 2FA & reports | TypeScript |
+| [rosterflow](https://github.com/tahadeab/rosterflow) | Team roster management system | C++ |
 | [evidence-studio](https://github.com/tahadeab/evidence-studio) | Autonomous research workspace with source-linked reports | TypeScript |
+
+---
+
+## 🌐 Live Demos
+
+Try these projects directly in your browser:
+
+| Demo | Description |
+|---|---|
+| **[QR Code Generator](https://tahadeab.github.io/qr-code-generator/)** | Type any text or URL → instant QR code → download as PNG |
+| **[Habit Tracker](https://tahadeab.github.io/habit-tracker/)** | Plan daily/weekly habits, check in on Today, and track progress on Stats |
+
+---
+
+## 📦 Releases & Packages
+
+| Project | Artifact |
+|---|---|
+| [mx-player](https://github.com/tahadeab/mx-player/releases) | Android debug APK (`mx-player-debug.apk`) |
+| [gym-management-system](https://github.com/tahadeab/gym-management-system/releases) | Windows desktop installer (`PulseForge-Gym-Management-Setup-1.0.0.exe`) |
+| [qr-code-generator](https://github.com/tahadeab/qr-code-generator/releases) · [habit-tracker](https://github.com/tahadeab/habit-tracker/releases) · [enterprise-shop](https://github.com/tahadeab/enterprise-shop/releases) · [financial-management-system](https://github.com/tahadeab/financial-management-system/releases) | Web build archives (`v1.0.0`) |
+| [log-analysis-pipeline](https://github.com/tahadeab/log-analysis-pipeline/pkgs/container/log-analysis-pipeline) · [pharmacy-system](https://github.com/tahadeab/pharmacy-system/pkgs/container/pharmacy-system) | Docker images published to GHCR |
 
 ---
 
