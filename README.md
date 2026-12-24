@@ -52,6 +52,7 @@ Try these projects directly in your browser:
 | Project | Artifact |
 |---|---|
 | [mx-player](https://github.com/tahadeab/mx-player/releases) | Android debug APK (`mx-player-debug.apk`) |
+| [note-taking-app](https://github.com/tahadeab/note-taking-app/releases) | Android release APK (`note-taking-app-v1.0.0.apk`) |
 | [gym-management-system](https://github.com/tahadeab/gym-management-system/releases) | Windows desktop installer (`PulseForge-Gym-Management-Setup-1.0.0.exe`) |
 | [qr-code-generator](https://github.com/tahadeab/qr-code-generator/releases) · [habit-tracker](https://github.com/tahadeab/habit-tracker/releases) · [enterprise-shop](https://github.com/tahadeab/enterprise-shop/releases) · [financial-management-system](https://github.com/tahadeab/financial-management-system/releases) | Web build archives (`v1.0.0`) |
 | [log-analysis-pipeline](https://github.com/tahadeab/log-analysis-pipeline/pkgs/container/log-analysis-pipeline) · [pharmacy-system](https://github.com/tahadeab/pharmacy-system/pkgs/container/pharmacy-system) | Docker images published to GHCR |
