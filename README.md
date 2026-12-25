@@ -32,6 +32,8 @@ There I publish projects such as:
 | [tech-news-ai-agent](https://github.com/tahadeab/tech-news-ai-agent) | Autonomous bilingual tech-news agent → Telegram reports | Python · LLM · RSS |
 | [financial-management-system](https://github.com/tahadeab/financial-management-system) | Bilingual financial management system with 2FA & reports | TypeScript |
 | [rosterflow](https://github.com/tahadeab/rosterflow) | Team roster management system | C++ |
+| [unigate](https://github.com/tahadeab/unigate) | University e-lecture platform with RBAC, courses & grading | PHP · MySQL |
+| [weekly-tech-news-automation](https://github.com/tahadeab/weekly-tech-news-automation) | Automated weekly tech-news digest from RSS feeds | Python |
 | [evidence-studio](https://github.com/tahadeab/evidence-studio) | Autonomous research workspace with source-linked reports | TypeScript |
 
 ---
@@ -54,6 +56,8 @@ Try these projects directly in your browser:
 | [mx-player](https://github.com/tahadeab/mx-player/releases) | Android debug APK (`mx-player-debug.apk`) |
 | [note-taking-app](https://github.com/tahadeab/note-taking-app/releases) | Android release APK (`note-taking-app-v1.0.0.apk`) |
 | [gym-management-system](https://github.com/tahadeab/gym-management-system/releases) | Windows desktop installer (`PulseForge-Gym-Management-Setup-1.0.0.exe`) |
+| [rosterflow](https://github.com/tahadeab/rosterflow/releases) | Cross-platform binaries + `SHA256SUMS.txt` (`v2.0.0`) |
+| [smart-school-management](https://github.com/tahadeab/smart-school-management/releases) | Windows installer + ready database backup (`v1.0.0`, archived) |
 | [qr-code-generator](https://github.com/tahadeab/qr-code-generator/releases) · [habit-tracker](https://github.com/tahadeab/habit-tracker/releases) · [enterprise-shop](https://github.com/tahadeab/enterprise-shop/releases) · [financial-management-system](https://github.com/tahadeab/financial-management-system/releases) | Web build archives (`v1.0.0`) |
 | [log-analysis-pipeline](https://github.com/tahadeab/log-analysis-pipeline/pkgs/container/log-analysis-pipeline) · [pharmacy-system](https://github.com/tahadeab/pharmacy-system/pkgs/container/pharmacy-system) | Docker images published to GHCR |
 
