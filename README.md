@@ -6,6 +6,25 @@
 
 ---
 
+## 🚀 Active Account — AI Engineering
+
+[![tahadeab-ai](https://img.shields.io/badge/GitHub-tahadeab--ai-181717?style=for-the-badge&logo=github)](https://github.com/tahadeab-ai)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-tahadhiab-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/tahadhiab)
+
+There I publish projects such as:
+- **ara-reason-grpo** — Arabic math reasoning on Qwen3-1.7B via SFT + Language-Gated GRPO (RLVR) → GGUF
+- **shelf-pulse-ai** — Offline edge-AI Android retail inventory counter (YOLO11 + NCNN + ByteTrack)
+- **aravision-ai** — Offline Android photo & document scanner
+- **silent-exec** — On-device Android AI agent powered by llama.cpp
+- **mcp-eval-harness** — Evaluation framework for MCP tool calling & agent reliability
+- **edge-modelops-registry** — ModelOps / OTA model registry for edge AI apps
+
+> Moved there from this account: **evidence-studio** (autonomous research workspace), **multi-agent-software-factory** (Forgeflow), **collab-editor** (real-time editor with Gemini assistant), **ai-agent**.
+
+---
+
+---
+
 ## 🗂️ Selected Portfolio (this account)
 
 | Project | Description | Tech |
@@ -30,23 +49,6 @@
 
 ### Archived legacy (kept for history)
 `smart-school-management` (C# · SQL Server) · `gymsystem` (C#) · `web-survey-about-coffee` · `timer-clock` · `translator` · `mock-server-api` · `weekly-tech-news-automation`
-
----
-
-## 🚀 Active Account — AI Engineering
-
-[![tahadeab-ai](https://img.shields.io/badge/GitHub-tahadeab--ai-181717?style=for-the-badge&logo=github)](https://github.com/tahadeab-ai)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-tahadhiab-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/tahadhiab)
-
-There I publish projects such as:
-- **ara-reason-grpo** — Arabic math reasoning on Qwen3-1.7B via SFT + Language-Gated GRPO (RLVR) → GGUF
-- **shelf-pulse-ai** — Offline edge-AI Android retail inventory counter (YOLO11 + NCNN + ByteTrack)
-- **aravision-ai** — Offline Android photo & document scanner
-- **silent-exec** — On-device Android AI agent powered by llama.cpp
-- **mcp-eval-harness** — Evaluation framework for MCP tool calling & agent reliability
-- **edge-modelops-registry** — ModelOps / OTA model registry for edge AI apps
-
-> Moved there from this account: **evidence-studio** (autonomous research workspace), **multi-agent-software-factory** (Forgeflow), **collab-editor** (real-time editor with Gemini assistant), **ai-agent**.
 
 ---
 
