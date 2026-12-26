@@ -23,8 +23,6 @@ There I publish projects such as:
 
 ---
 
----
-
 ## 🗂️ Selected Portfolio (this account)
 
 | Project | Description | Tech |
