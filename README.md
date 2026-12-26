@@ -45,18 +45,15 @@ There I publish projects such as:
 
 ### More on this account
 - **[pharmacy-system](https://github.com/tahadeab/pharmacy-system)** — Pharmacy management with prescription OCR (Django REST API, inventory, invoicing, RBAC, Docker)
-- **[enterprise-shop](https://github.com/tahadeab/enterprise-shop)** — E-commerce web app (React · TypeScript · Supabase · Stripe)
-- **[group-shared-expenses](https://github.com/tahadeab/group-shared-expenses)** — ExpenseSplit: shared expenses with automatic balances & settle-up (React 19 · Convex)
-- **[habit-tracker](https://github.com/tahadeab/habit-tracker)** · **[qr-code-generator](https://github.com/tahadeab/qr-code-generator)** — small web apps with live demos below
 
 ### Archived legacy (kept for history)
-`smart-school-management` (C# · SQL Server) · `gymsystem` (C#) · `web-survey-about-coffee` · `timer-clock` · `translator` · `mock-server-api` · `weekly-tech-news-automation` · `Fullstack_Chat_MCP` · `PulseForge_GYM_Management`
+`smart-school-management` (C# · SQL Server) · `gymsystem` (C#) · `web-survey-about-coffee` · `timer-clock` · `translator` · `mock-server-api` · `weekly-tech-news-automation` · `Fullstack_Chat_MCP` · `PulseForge_GYM_Management` · `stoppable-shortest-first-algorithm` · `ai-webbaseline-assistant` · `travel-discovery` · `enterprise-shop` · `group-shared-expenses` · `habit-tracker` · `qr-code-generator`
 
 ---
 
 ## 🌐 Live Demos
 
-Try these projects directly in your browser:
+Try these archived small apps directly in your browser (code archived, demos remain live):
 
 | Demo | Description |
 |---|---|
