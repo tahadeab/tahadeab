@@ -2,7 +2,7 @@
 
 **IT Student · Full-Stack Developer** — I build practical web, desktop, mobile and applied systems.
 
-> 📌 **This is my earlier / full-stack portfolio account.** My current work in **AI Engineering** (LLM fine-tuning, AI agents & MCP, on-device AI, document VLMs) lives at **[github.com/tahadeab-ai](https://github.com/tahadeab-ai)**.
+> 📌 **This is my earlier / full-stack portfolio account.** My current work in **AI Engineering** (LLM fine-tuning, AI agents & MCP, on-device AI, document VLMs) lives at **[github.com/tahadeab-ai](https://github.com/tahadeab-ai)**, while my earlier AI agent & automation projects remain here below.
 
 ---
 
@@ -18,8 +18,6 @@ There I publish projects such as:
 - **silent-exec** — On-device Android AI agent powered by llama.cpp
 - **mcp-eval-harness** — Evaluation framework for MCP tool calling & agent reliability
 - **edge-modelops-registry** — ModelOps / OTA model registry for edge AI apps
-
-> Moved there from this account: **evidence-studio** (autonomous research workspace), **multi-agent-software-factory** (Forgeflow), **collab-editor** (real-time editor with Gemini assistant), **ai-agent**.
 
 ---
 
@@ -37,16 +35,22 @@ There I publish projects such as:
 | **[rosterflow](https://github.com/tahadeab/rosterflow)** | Team roster management system with cross-platform binaries & `SHA256SUMS.txt` | C++ |
 | **[erpnext-arabic-edition](https://github.com/tahadeab/erpnext-arabic-edition)** | ERPNext Arabic localization kit: 99.99% Arabic UI translation, Hijri (Um Al-Qura) calendar, Moyasar/Tap payment gateways, Windows installer & auto-sync workflow | Python · Frappe/ERPNext · Docker · NSIS |
 
-### More on this account
+### AI & Automation (this account)
+- **[evidence-studio](https://github.com/tahadeab/evidence-studio)** — Autonomous research workspace turning questions into evidence-led, source-linked reports (TypeScript · LLM)
+- **[multi-agent-software-factory](https://github.com/tahadeab/multi-agent-software-factory)** — Forgeflow: multi-agent software factory turning requirements into governed development workflows (TypeScript · LLM)
+- **[collab-editor](https://github.com/tahadeab/collab-editor)** — Real-time collaborative writing workspace with a Gemini AI assistant & version history (React · Vite · Firebase)
+- **[ai-agent](https://github.com/tahadeab/ai-agent)** — Python AI agent with automation workflow and pytest test suite (Python · LLM)
 - **[tech-news-ai-agent](https://github.com/tahadeab/tech-news-ai-agent)** — Autonomous bilingual tech-news agent → Telegram reports (Python · LLM · RSS)
+- **[bilingual-chatbot](https://github.com/tahadeab/bilingual-chatbot)** — Bilingual AI chatbot, graduation project (Flask · Ollama)
+
+### More on this account
 - **[pharmacy-system](https://github.com/tahadeab/pharmacy-system)** — Pharmacy management with prescription OCR (Django REST API, inventory, invoicing, RBAC, Docker)
 - **[enterprise-shop](https://github.com/tahadeab/enterprise-shop)** — E-commerce web app (React · TypeScript · Supabase · Stripe)
 - **[group-shared-expenses](https://github.com/tahadeab/group-shared-expenses)** — ExpenseSplit: shared expenses with automatic balances & settle-up (React 19 · Convex)
-- **[bilingual-chatbot](https://github.com/tahadeab/bilingual-chatbot)** — Bilingual AI chatbot, graduation project (Flask · Ollama)
 - **[habit-tracker](https://github.com/tahadeab/habit-tracker)** · **[qr-code-generator](https://github.com/tahadeab/qr-code-generator)** — small web apps with live demos below
 
 ### Archived legacy (kept for history)
-`smart-school-management` (C# · SQL Server) · `gymsystem` (C#) · `web-survey-about-coffee` · `timer-clock` · `translator` · `mock-server-api` · `weekly-tech-news-automation`
+`smart-school-management` (C# · SQL Server) · `gymsystem` (C#) · `web-survey-about-coffee` · `timer-clock` · `translator` · `mock-server-api` · `weekly-tech-news-automation` · `Fullstack_Chat_MCP` · `PulseForge_GYM_Management`
 
 ---
 
