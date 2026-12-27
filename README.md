@@ -7,7 +7,7 @@
 [![Active AI account](https://img.shields.io/badge/GitHub-tahadeab--ai-181717?style=for-the-badge&logo=github)](https://github.com/tahadeab-ai)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-tahadhiab-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/tahadhiab)
 
-## 🚀 Start here (60 seconds)
+## 🚀 Start here
 
 | Project | What it is | Try it |
 |---|---|---|
@@ -32,7 +32,7 @@
 > 🚀 **Flagship AI work: [github.com/tahadeab-ai](https://github.com/tahadeab-ai)** — `ara-reason-grpo`, `aradegdoc-bench`, `aradockit`, `shelf-pulse-ai`, `silent-exec`, `aravision-ai`, `mcp-eval-harness`.
 
 ## 🌐 Live demos
-[QR Code Generator](https://tahadeab.github.io/qr-code-generator/) · [Habit Tracker](https://tahadeab.github.io/habit-tracker/) (archived apps, demos stay online).
+[QR Code Generator](https://tahadeab.github.io/qr-code-generator/) · [Habit Tracker](https://tahadeab.github.io/habit-tracker/).
 
 ## 📫 Connect
-**AI account:** [tahadeab-ai](https://github.com/tahadeab-ai) · **Hugging Face:** [tahadhiab](https://huggingface.co/tahadhiab) · **Kaggle:** [tahadhiab](https://www.kaggle.com/tahadhiab) · **X:** [@taha_dhiab](https://x.com/taha_dhiab) · **LinkedIn:** [taha-dhiab](https://www.linkedin.com/in/taha-dhiab) · **Location:** Yemen · 🗄️ [Archived legacy projects](ARCHIVE.md)
+**AI account:** [tahadeab-ai](https://github.com/tahadeab-ai) · **Hugging Face:** [tahadhiab](https://huggingface.co/tahadhiab) · **Kaggle:** [tahadhiab](https://www.kaggle.com/tahadhiab) · **X:** [@taha_dhiab](https://x.com/taha_dhiab) · **LinkedIn:** [taha-dhiab](https://www.linkedin.com/in/taha-dhiab) · 🗄️ [Archived legacy projects](ARCHIVE.md)
