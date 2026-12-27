@@ -1,6 +1,6 @@
 # Hi, I'm Taha Dhiab 👋
 
-**Full-Stack & Applied AI Developer** — I build practical web, desktop, mobile and automation systems.
+**Full-Stack & Applied AI Developer** — web, desktop, mobile & automation.
 
 > 📌 **This is my Full-Stack & Applied Projects portfolio.** My current **AI Engineering** work (Arabic LLMs, GRPO/QLoRA, Document VLMs, AI agents & MCP, on-device AI) lives at **[github.com/tahadeab-ai](https://github.com/tahadeab-ai)**.
 
@@ -27,9 +27,9 @@
 | **[rosterflow](https://github.com/tahadeab/rosterflow)** | Team roster CLI + cross-platform binaries (C++) | [v2.0.0](https://github.com/tahadeab/rosterflow/releases/latest) |
 | **[unigate](https://github.com/tahadeab/unigate)** | University e-lecture platform (PHP · MySQL) | — |
 
-**Earlier AI projects on this account:** [ai-agent](https://github.com/tahadeab/ai-agent) (tool-calling CLI) · [tech-news-ai-agent](https://github.com/tahadeab/tech-news-ai-agent) (news → Telegram) · [multi-agent-software-factory](https://github.com/tahadeab/multi-agent-software-factory) · [evidence-studio](https://github.com/tahadeab/evidence-studio) · [collab-editor](https://github.com/tahadeab/collab-editor) · [bilingual-chatbot](https://github.com/tahadeab/bilingual-chatbot) (graduation project).
+**Earlier AI projects:** [ai-agent](https://github.com/tahadeab/ai-agent) · [tech-news-ai-agent](https://github.com/tahadeab/tech-news-ai-agent) · [multi-agent-software-factory](https://github.com/tahadeab/multi-agent-software-factory) · [evidence-studio](https://github.com/tahadeab/evidence-studio) · [collab-editor](https://github.com/tahadeab/collab-editor) · [bilingual-chatbot](https://github.com/tahadeab/bilingual-chatbot).
 
-> 🚀 **Flagship AI work lives at [github.com/tahadeab-ai](https://github.com/tahadeab-ai):** `ara-reason-grpo`, `aradegdoc-bench`, `aradockit`, `shelf-pulse-ai`, `silent-exec`, `aravision-ai`, `mcp-eval-harness`.
+> 🚀 **Flagship AI work: [github.com/tahadeab-ai](https://github.com/tahadeab-ai)** — `ara-reason-grpo`, `aradegdoc-bench`, `aradockit`, `shelf-pulse-ai`, `silent-exec`, `aravision-ai`, `mcp-eval-harness`.
 
 ## 🌐 Live demos
 [QR Code Generator](https://tahadeab.github.io/qr-code-generator/) · [Habit Tracker](https://tahadeab.github.io/habit-tracker/) (archived apps, demos stay online).
