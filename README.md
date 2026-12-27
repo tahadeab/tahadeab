@@ -1,6 +1,6 @@
 # Hi, I'm Taha Dhiab 👋
 
-**Full-Stack & Applied AI Developer** — web, desktop, mobile & automation.
+**Full-Stack & Applied AI Developer**.
 
 > 📌 **This is my Full-Stack & Applied Projects portfolio.** My current **AI Engineering** work (Arabic LLMs, GRPO/QLoRA, Document VLMs, AI agents & MCP, on-device AI) lives at **[github.com/tahadeab-ai](https://github.com/tahadeab-ai)**.
 
@@ -35,4 +35,4 @@
 [QR Code Generator](https://tahadeab.github.io/qr-code-generator/) · [Habit Tracker](https://tahadeab.github.io/habit-tracker/).
 
 ## 📫 Connect
-**AI account:** [tahadeab-ai](https://github.com/tahadeab-ai) · **Hugging Face:** [tahadhiab](https://huggingface.co/tahadhiab) · **Kaggle:** [tahadhiab](https://www.kaggle.com/tahadhiab) · **X:** [@taha_dhiab](https://x.com/taha_dhiab) · **LinkedIn:** [taha-dhiab](https://www.linkedin.com/in/taha-dhiab) · 🗄️ [Archived legacy projects](ARCHIVE.md)
+**AI account:** [tahadeab-ai](https://github.com/tahadeab-ai) · **Kaggle:** [tahadhiab](https://www.kaggle.com/tahadhiab) · **X:** [@taha_dhiab](https://x.com/taha_dhiab) · **LinkedIn:** [taha-dhiab](https://www.linkedin.com/in/taha-dhiab) · 🗄️ [Archived legacy projects](ARCHIVE.md)
